@@ -1,0 +1,6 @@
+{
+  "name": "RetailPulse AI",
+  "description": "AI-powered retail operations platform for automated stockout predictions, shelf analysis, restocking task automation, and intelligent store assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
